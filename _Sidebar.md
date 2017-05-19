@@ -8,6 +8,7 @@ Setup
 ***
 
 **Fundamentals :**  
+  Syntax  
   Grid  
   Colors  
   Shadow  
