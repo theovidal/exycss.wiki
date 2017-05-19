@@ -27,4 +27,7 @@
   **Media** :  
     [Images  ](https://github.com/Exybore/exycss/wiki/Images)     
     [Videos  ](https://github.com/Exybore/exycss/wiki/Videos)     
-    [Audios  ](https://github.com/Exybore/exycss/wiki/Audios)     
+    [Audios  ](https://github.com/Exybore/exycss/wiki/Audios)   
+***
+**Others :**
+    [Templates  ](https://github.com/Exybore/exycss/wiki/Templates)  
