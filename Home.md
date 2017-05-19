@@ -2,25 +2,4 @@
 Welcome to the ExyCSS framework guide !
 Here you can learn fundamentals and components of the framework, and create your websites easily.
 
-***
-
-Table of content :
-* Introduction
-* Setup
-* Fundamentals :
-  * Syntax
-  * Grid
-  * Colors
-  * Shadows
-* Components :
-  * Text
-  * Buttons
-  * Header
-  * Footer
-  * Media
-    * Images
-    * Videos
-    * Audios
-  * Sections
-  * Forms
-  * Dialogs
+Just navigate with the menu located on the right and explore the framework !
