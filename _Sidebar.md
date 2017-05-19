@@ -7,14 +7,14 @@ Setup
 
 ***
 
-**Fundamentals :**
+**Fundamentals :**  
   Grid  
   Colors  
   Shadow  
 
 ***
 
-**Components :**
+**Components :**  
   Text  
   Buttons  
   Header  
