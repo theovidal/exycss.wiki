@@ -2,16 +2,16 @@
 
 ***
 
-Introduction  
-Setup
+[Introduction  ](https://github.com/Exybore/exycss/wiki/Introduction) 
+[Setup  ](https://github.com/Exybore/exycss/wiki/Setup)
 
 ***
 
 **Fundamentals :**  
-  Syntax  
-  Grid  
-  Colors  
-  Shadow  
+  [Syntax  ](https://github.com/Exybore/exycss/wiki/Syntax)
+  [Grid  ](https://github.com/Exybore/exycss/wiki/Grid)
+  [Colors  ](https://github.com/Exybore/exycss/wiki/Colors)  
+  [Shadow  ](https://github.com/Exybore/exycss/wiki/Shadow) 
 
 ***
 
