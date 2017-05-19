@@ -19,3 +19,12 @@ Setup
   Buttons  
   Header  
   Footer  
+  Sections  
+  Forms  
+  Dialogs  
+***
+  **Media** :  
+    Images  
+    Videos  
+    Audios  
+ ***
