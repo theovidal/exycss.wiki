@@ -2,28 +2,20 @@
 
 ***
 
-Introduction
-
+Introduction  
 Setup
 
 ***
 
 **Fundamentals :**
-
-  Grid
-
-  Colors
-
-  Shadow
+  Grid  
+  Colors  
+  Shadow  
 
 ***
 
 **Components :**
-
-  Text
-
-  Buttons
-
-  Header
-
-  Footer
+  Text  
+  Buttons  
+  Header  
+  Footer  
