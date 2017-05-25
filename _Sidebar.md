@@ -1,8 +1,4 @@
 **[Home](https://github.com/Exybore/exycss/wiki)**
-
-***
-
-[Introduction  ](https://github.com/Exybore/exycss/wiki/Introduction)   
 [Setup  ](https://github.com/Exybore/exycss/wiki/Setup)  
 
 ***
