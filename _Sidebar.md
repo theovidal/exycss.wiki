@@ -8,6 +8,7 @@
   [Grid  ](https://github.com/Exybore/exycss/wiki/Grid)  
   [Colors  ](https://github.com/Exybore/exycss/wiki/Colors)    
   [Shadow  ](https://github.com/Exybore/exycss/wiki/Shadow)   
+  [Borders  ](https://github.com/Exybore/exycss/wiki/Borders)   
 
 ***
 
