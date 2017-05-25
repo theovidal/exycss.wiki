@@ -23,7 +23,7 @@ Our header system is simple but rich.
     <li><a href="#!" class="exy-header__link">Home</a></li>
     <li><a href="#!" class="exy-header__link">Git repo</a></li>
     <li><a href="#!" class="exy-header__link">Wiki</a></li>
-    <li><a href="#!" class="exy-header__link exy-header__close-mobile" onclick="mobile_desactivate();"><i class="material-icons">close</i></a></li>
+    <li><a href="#!" class="exy-header__link exy-header__close-mobile"><i class="material-icons">close</i></a></li>
   </ul>
 ```
 ## Step by step
@@ -125,7 +125,7 @@ _Note : it's recommended to put a material icon right here_
 </ul>
 ```
 
-**8.** If you want a close button to your mobile navigation, just add an element who has `exy-header__close-mobile` class and a click action with `mobile_desactivate()` function. We recommend to put a material icon right here.
+**8.** If you want a close button to your mobile navigation, just add an element who has `exy-header__close-mobile` class.  We recommend to put a material icon right here.
 ```html
 <header class="exy-header__container exy-color__red-600-back">
     <div class="exy-header__mobile-menu">
@@ -145,6 +145,6 @@ _Note : it's recommended to put a material icon right here_
     <li><a href="#!" class="exy-header__link">Home</a></li>
     <li><a href="#!" class="exy-header__link">Git repo</a></li>
     <li><a href="#!" class="exy-header__link">Wiki</a></li>
-    <li><a href="#!" class="exy-header__link exy-header__close-mobile" onclick="mobile_desactivate();"><i class="material-icons">close</i></a></li>
+    <li><a href="#!" class="exy-header__link exy-header__close-mobile"><i class="material-icons">close</i></a></li>
 </ul>
 ```
