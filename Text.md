@@ -36,7 +36,7 @@ You can also make classic text formatting :
 ```html
 <p class="exy-text__underline">Underlined text</p>
 <p class="exy-text__overline">Over-lined text</p>
-<p class="exy-text__line-though">Lined-though text</p>
+<p class="exy-text__line-through">Lined-through text</p>
 <p class="exy-text__italic">Italic text</p>
 <p class="exy-text__oblique">Oblique text</p>
 ```
