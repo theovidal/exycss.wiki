@@ -23,10 +23,41 @@ In ExyCSS, you can resize texts at the same size of headings. That's simple to u
 <p class="exy-text__xl">XL text</p>
 <p class="exy-text__xxl">XXL text</p>
 ```
-## Text formating
+## Text formatting
 The framework include different variations of bold text : 300, 400, 600, 900 and default (which is 500). You can choose what you want, and what is the most adapted at the situation.
 ```html
+<p class="exy-text__bold-300">Bold text 300</p>
 <p class="exy-text__bold-400">Bold text 400</p>
-<p class="exy-text__bold-400">Bold text 400</p>
-<p class="exy-text__bold-400">Bold text 400</p>
+<p class="exy-text__bold-600">Bold text 600</p>
+<p class="exy-text__bold-900">Bold text 900</p>
+<p class="exy-text__bold">Default bold text</p>
+```
+You can also make classic text formatting :  
+```html
+<p class="exy-text__underline">Underlined text</p>
+<p class="exy-text__overline">Over-lined text</p>
+<p class="exy-text__line-though">Lined-though text</p>
+<p class="exy-text__italic">Italic text</p>
+<p class="exy-text__oblique">Oblique text</p>
+```
+## Horizontal rules (hr)
+You have a choice of five different horizontal rules : classic, dotted, dashed, double or with a gradient.  
+Just add the `exy-hr__type` class to an `hr` element. Replace type by a choice listed above.
+```html
+<p>HR with a gradient :</p>
+<hr class="exy-hr__gradient" />
+<p>Double line HR</p>
+<hr class="exy-hr__double" />
+<p>Dashed HR</p>
+<hr class="exy-hr__dashed" />
+<p>Dotted HR</p>
+<hr class="exy-hr__dotted" />
+<p>Classic HR</p>
+<hr />
+```
+## Text transformation
+You can easily transform a text in uppercase, lowercase or with a capital letter at each word. Simply add `exy-text__type` class to your element. Replace type by a choice listed above.
+```html
+<p class="exy-text__uppercase">text in uppercase</p>
+<p class="exy-text__uppercase">text in uppercase</p>
 ```
