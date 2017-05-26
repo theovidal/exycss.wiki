@@ -2,7 +2,7 @@
 The setup of the framework on your site is simple. There is two ways and you can choose yours.  
 We are going to download the framework files (CSS and JavaScript) and import Roboto Font and Material Icons (This last is optional but recommended).
 # First method : minified CSS
-If you want to directly start with a minimalist file, then [download the .zip file](https://exybore.github.io/download/exycss.zip) and extract it to your directory. It will be like this :  
+If you want to directly start with a minimalist file, then [download the .zip file](https://exybore.github.io/download/exycss.zip) and extract it in your directory. It will be like this :  
 ```
 MySite/
   |
