@@ -56,8 +56,10 @@ Just add the `exy-hr__type` class to an `hr` element. Replace type by a choice l
 <hr />
 ```
 ## Text transformation
-You can easily transform a text in uppercase, lowercase or with a capital letter at each word. Simply add `exy-text__type` class to your element. Replace type by a choice listed above.
+You can easily transform a text in uppercase, lowercase or capitalize. Simply add `exy-text__type` class to your element. Replace type by a choice listed above.
 ```html
 <p class="exy-text__uppercase">text in uppercase</p>
-<p class="exy-text__uppercase">text in uppercase</p>
+<p class="exy-text__lowercase">TEXT IN LOWERCASE</p>
+<p class="exy-text__capitalize">CAPITAL LETTER TO EACH WORD</p>
 ```
+[Go to the demo page](https://exybore.github.io/exycss/text)
