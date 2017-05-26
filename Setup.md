@@ -18,7 +18,7 @@ MySite/
   |
   |- index.html
 ```
-Time to start our website. Go to the main page of your website and put this basic code :  
+Time to start our website. Go to the main page and put this basic code :  
 ```html
 <!DOCTYPE html>
 <html>
@@ -78,10 +78,10 @@ MyWebsite/
     |
     |- index.html
 ```
-Time to start our website. Go to the main page of your website and put this basic code :  
+Time to start our website. Go to the main page and put this basic code :  
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
   <head>
     <title>ExyCSS Showcase</title>
 
@@ -119,4 +119,5 @@ Time to start our website. Go to the main page of your website and put this basi
 </html>
 ```
   
-Now it's time to start our website ! Be careful when you read the fundamentals : they're very important for the framework comprehension !
+Now it's time to start our website ! You just have to refer to the documentations on the menu located at the right.  
+Be careful when you read the fundamentals : they're very important for the framework comprehension !
