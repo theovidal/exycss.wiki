@@ -10,4 +10,4 @@ To color the background of any element, just add **-back** at the end of the cla
 I'm a red div !
 </div>
 ```
-[See all available colors at this page](https://exybore.github.io/exycss/color)
+[See all available colors at this page](https://exybore.github.io/exycss/colors)
