@@ -60,6 +60,6 @@ You can easily transform a text in uppercase, lowercase or capitalize. Simply ad
 ```html
 <p class="exy-text__uppercase">text in uppercase</p>
 <p class="exy-text__lowercase">TEXT IN LOWERCASE</p>
-<p class="exy-text__capitalize">CAPITAL LETTER TO EACH WORD</p>
+<p class="exy-text__capitalize">capital letter to each word</p>
 ```
 [Go to the demo page](https://exybore.github.io/exycss/text)
