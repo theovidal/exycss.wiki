@@ -1,6 +1,6 @@
 # ExyCSS - Grid
 The framework is based on a grid, who allows developers to simply scale things, and to make them responsive.  
-Our grid can contain 20 cells in a row.  
+Our grid can contain a maximum of 20 cells in a row.  
 To implement a cell container, just put a `div` element with `exy-grid__container`.
 ```html
 <div class="exy-grid__container">
