@@ -14,4 +14,4 @@ If you want to have round corners, just add the `exy-border__radius-value` class
   Div with a 2px border and a radius of 1
 </div>
 ```
-**Available radiuses :** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 35, 40, 45, 50  
+**Available radius :** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 35, 40, 45, 50  
